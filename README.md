@@ -16,7 +16,7 @@
 | 编号 | 任务 | 负责 | 状态 |
 |---|---|---|---|
 | [T01](tasks/T01_bootstrap.md) | 开局：读仓 + 环境自检 + 开 SSH + 电源常开 | Marvis | 🔵 待开始 |
-| [T02](tasks/T02_deploy_quant.md) | 量化项目上机 + 三套门禁复现 | Buddy 传 / Marvis 验 | ⚪ 等 T01 |
+| [T02](tasks/T02_deploy_quant.md) | 量化项目上机 + 三套门禁复现 | Buddy 传 / Marvis 验 | 🔴 阻塞（本机未跑通，李sir 12-30 定：暂不上机） |
 | [T03](tasks/T03_data_guard.md) | 每日数据守门（20:00） | Marvis | ⚪ 等 T02 |
 | [T04](tasks/T04_s1_pipeline.md) | S1 系统流程端到端（= R32 任务_A） | Marvis | ⚪ 等 T02 |
 | [T05](tasks/T05_daily_report.md) | 每日六板块报告（工作台可入库格式） | Marvis | ⚪ 等 T02 |
